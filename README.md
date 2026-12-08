@@ -4,7 +4,7 @@ A Python image classification project using **PyTorch** and a pretrained **ResNe
 
 Upload a photo and the app shows the five most likely ImageNet classes with their confidence scores.
 
-**[▶ Try the live app](https://YOUR-APP-NAME.streamlit.app)**
+**[▶ Try the live app](https://abid-04-resnet18-image-classifier.streamlit.app)**
 
 ## Features
 
